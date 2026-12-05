@@ -83,7 +83,7 @@ export default class extends HTMLElement {
 		/* Light DOM 側のアンカー要素 */
 		const $anchor = shadow.querySelector<HTMLSlotElement>('slot[name="anchor"]')!.assignedNodes().at(0);
 		if ($anchor === undefined) {
-			throw new Error(`Element \`[slot=anchor]\` not found: ${this.getHTML().trim()}`);
+			throw new Error(`Element \`[slot=anchor]\` not found: \`${this.outerHTML.trim()}\``);
 		}
 		if (!($anchor instanceof HTMLAnchorElement)) {
 			throw new TypeError(`Element \`${($anchor.cloneNode(false) as HTMLElement).outerHTML.trim()}\` must be a \`<a>\` element`);
