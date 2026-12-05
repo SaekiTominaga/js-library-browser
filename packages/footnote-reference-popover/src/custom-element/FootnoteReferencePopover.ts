@@ -83,10 +83,10 @@ export default class extends HTMLElement {
 		/* Light DOM 側のアンカー要素 */
 		const $anchor = shadow.querySelector<HTMLSlotElement>('slot[name="anchor"]')!.assignedNodes().at(0);
 		if ($anchor === undefined) {
-			throw new Error('Element `[slot=anchor]` not found');
+			throw new Error(`Element \`[slot=anchor]\` not found: \`${this.outerHTML.trim()}\``);
 		}
 		if (!($anchor instanceof HTMLAnchorElement)) {
-			throw new TypeError('Element `[slot=anchor]` must be a `<a>` element');
+			throw new TypeError(`Element \`${($anchor.cloneNode(false) as HTMLElement).outerHTML.trim()}\` must be a \`<a>\` element`);
 		}
 		$anchor.role = 'button';
 		$anchor.ariaExpanded = 'false'; // popovertarget's mapping <https://www.w3.org/TR/html-aam-1.0/#att-popovertarget>
@@ -102,7 +102,7 @@ export default class extends HTMLElement {
 		const $popoverHideButtonTemplate = shadow.querySelector<HTMLSlotElement>('slot[name="popover__hide"]')!.assignedNodes().at(0);
 		if ($popoverHideButtonTemplate !== undefined) {
 			if (!($popoverHideButtonTemplate instanceof HTMLTemplateElement)) {
-				throw new TypeError('Element `[slot=popover__hide]` must be a `<template>` element');
+				throw new TypeError(`Element \`${($popoverHideButtonTemplate.cloneNode(false) as HTMLElement).outerHTML.trim()}\` must be a \`<template>\` element`);
 			}
 
 			shadow.querySelector<HTMLButtonElement>('[part~="popover__hide"]')!.append($popoverHideButtonTemplate.content);

@@ -22,7 +22,7 @@ describe('slot=anchor', () => {
 
 		expect(errors).toHaveLength(1);
 		expect(errors[0]).toBeInstanceOf(Error);
-		expect(errors[0]?.message).toBe('Element `[slot=anchor]` not found');
+		expect(errors[0]?.message).toBe('Element `[slot=anchor]` not found: `<fn-ref></fn-ref>`');
 	});
 
 	test('element name mismatch', () => {
@@ -41,7 +41,7 @@ describe('slot=anchor', () => {
 
 		expect(errors).toHaveLength(1);
 		expect(errors[0]).toBeInstanceOf(TypeError);
-		expect(errors[0]?.message).toBe('Element `[slot=anchor]` must be a `<a>` element');
+		expect(errors[0]?.message).toBe('Element `<p slot="anchor"></p>` must be a `<a>` element');
 	});
 
 	test('init attributes', () => {
@@ -138,7 +138,7 @@ describe('popover hide button', () => {
 
 		expect(errors).toHaveLength(1);
 		expect(errors[0]).toBeInstanceOf(TypeError);
-		expect(errors[0]?.message).toBe('Element `[slot=popover__hide]` must be a `<template>` element');
+		expect(errors[0]?.message).toBe('Element `<p slot="popover__hide"></p>` must be a `<template>` element');
 	});
 
 	test('custom html', () => {
