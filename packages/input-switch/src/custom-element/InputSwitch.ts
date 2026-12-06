@@ -32,6 +32,7 @@ export default class InputSwitch extends HTMLElement {
 				--block-size: 1.9em;
 				--inline-size: calc(var(--block-size) * 2.3);
 				--animation-duration: 0.25s;
+				--animation-timing-function: ease-out;
 				--disabled-opacity: 0.5;
 				--track-color-on: oklch(73.03% 0.1944 147.44deg);
 				--track-color-off: oklch(82.09% 0.0028 286.34deg);
@@ -57,11 +58,16 @@ export default class InputSwitch extends HTMLElement {
 				opacity: var(--disabled-opacity);
 			}
 
+			[part~="track"],
+			[part~="thumb"] {
+				transition-duration: var(--animation-duration);
+				transition-timing-function: var(--animation-timing-function);
+			}
+
 			[part~="track"] {
 				display: inline flex;
 				flex-wrap: nowrap;
 				align-items: center;
-				transition-duration: var(--animation-duration);
 				transition-property: background-color;
 				border-radius: var(--block-size);
 				background-color: var(--_track-color);
@@ -72,7 +78,6 @@ export default class InputSwitch extends HTMLElement {
 
 			[part~="thumb"] {
 				translate: var(--_thumb-translate-x);
-				transition-duration: var(--animation-duration);
 				transition-property: translate, border-color;
 				border: var(--_thumb-border-width) solid var(--_track-color);
 				border-radius: var(--thumb-block-size);
