@@ -60,17 +60,18 @@ Using the `CustomStateSet`. ([Can I use...](https://caniuse.com/mdn-api_customst
 
 The following CSS custom properties can be used to customize the style. The default values for each are similar to the user agent style for `<input type=checkbox switch>` in Safari.
 
-| name                   | Default value                         | Description                                                                                                                                |
-| ---------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `--block-size`         | `1.9em`                               | Block size of switch control                                                                                                               |
-| `--inline-size`        | `calc(var(--block-size) * 2.3)`       | Inline size of switch control                                                                                                              |
-| `--animation-duration` | `0.25s`                               | Time a transition animation ([`transition-duration`](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-duration) property value) |
-| `--disabled-opacity`   | `0.5`                                 | Opacity when switch is disabled ([`opacity`](https://developer.mozilla.org/en-US/docs/Web/CSS/                                             | `--disabled-opacity` | `0.5` | Opacity when switch is disabled ([`opacity`](https://developer.mozilla.org/en-US/docs/Web/CSS/opacity) property value) |
-| `--track-color-on`     | `oklch(73.03% 0.1944 147.44deg)`      | Track color when switch is on                                                                                                              |
-| `--track-color-off`    | `oklch(82.09% 0.0028 286.34deg)`      | Track color when switch is off                                                                                                             |
-| `--thumb-block-size`   | `calc(var(--block-size) - 4px)`       | Block size of thumb ball                                                                                                                   |
-| `--thumb-inline-size`  | `calc(var(--thumb-block-size) * 1.5)` | Inline size of thumb ball                                                                                                                  |
-| `--thumb-color`        | `oklch(100% 0 0deg)`                  | Color of thumb ball                                                                                                                        |
+| name                          | Default value                         | Description                                                                                                                                                                               |
+| ----------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--block-size`                | `1.9em`                               | Block size of switch control                                                                                                                                                              |
+| `--inline-size`               | `calc(var(--block-size) * 2.3)`       | Inline size of switch control                                                                                                                                                             |
+| `--animation-duration`        | `0.25s`                               | Length of time in transition animation ([`transition-duration`](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-duration) property value)                                     |
+| `--animation-timing-function` | `ease-out`                            | Easing function in transition animation ([`transition-timing-function`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-timing-function) property value) |
+| `--disabled-opacity`          | `0.5`                                 | Opacity when switch is disabled ([`opacity`](https://developer.mozilla.org/en-US/docs/Web/CSS/opacity) property value)                                                                    |
+| `--track-color-on`            | `oklch(73.03% 0.1944 147.44deg)`      | Track color when switch is on                                                                                                                                                             |
+| `--track-color-off`           | `oklch(82.09% 0.0028 286.34deg)`      | Track color when switch is off                                                                                                                                                            |
+| `--thumb-block-size`          | `calc(var(--block-size) - 4px)`       | Block size of thumb ball                                                                                                                                                                  |
+| `--thumb-inline-size`         | `calc(var(--thumb-block-size) * 1.5)` | Inline size of thumb ball                                                                                                                                                                 |
+| `--thumb-color`               | `oklch(100% 0 0deg)`                  | Color of thumb ball                                                                                                                                                                       |
 
 The shadow DOM of the switch looks like this.
 
