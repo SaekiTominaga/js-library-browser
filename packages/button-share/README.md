@@ -7,7 +7,7 @@ Share button using [Web Share API](https://www.w3.org/TR/web-share/).
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/button-share/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/button-share/demo/)
 
 ## Examples
 

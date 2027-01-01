@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/table-cell-ditto/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/table-cell-ditto/demo/)
 
 ## Examples
 

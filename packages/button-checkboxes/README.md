@@ -14,7 +14,7 @@ Using the `ariaControlsElements` property. ([Can I use...](https://caniuse.com/m
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/button-checkboxes/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/button-checkboxes/demo/)
 
 ## Examples
 

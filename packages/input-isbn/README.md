@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/input-isbn/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/input-isbn/demo/)
 
 ## Examples
 

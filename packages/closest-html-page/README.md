@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/)
 
 ## Examples
 

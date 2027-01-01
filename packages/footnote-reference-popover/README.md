@@ -23,7 +23,7 @@ Using the CSS anchor positioning. ([Can I use...](https://caniuse.com/css-anchor
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/footnote-reference-popover/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/footnote-reference-popover/demo/)
 
 ## Examples
 

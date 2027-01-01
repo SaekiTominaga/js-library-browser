@@ -9,7 +9,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/button-media-same-play/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/button-media-same-play/demo/)
 
 ## Examples
 

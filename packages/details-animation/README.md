@@ -20,7 +20,7 @@ Using the ShadowRoot: `adoptedStyleSheets`. ([Can I use...](https://caniuse.com/
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/details-animation/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/details-animation/demo/)
 
 ## Examples
 
