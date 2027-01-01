@@ -16,6 +16,15 @@ export default {
 			},
 		},
 	},
+	childNodeRules: [
+		{
+			selector: 'template',
+			inheritance: true,
+			rules: {
+				'no-refer-to-non-existent-id': false, // <template> 要素内の <output for> は実在する ID を指定しても誤判定される（v5.11.0）
+			},
+		},
+	],
 	overrideMode: 'merge',
 	overrides: {
 		'packages/button-clipboard/demo/index.html': {
