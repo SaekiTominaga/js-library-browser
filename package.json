@@ -36,7 +36,7 @@
 		"oxfmt": "0.75.0",
 		"oxlint": "1.90.0",
 		"oxlint-plugin-safely-storage": "1.0.2",
-		"oxlint-tsgolint": "7.0.2005",
+		"oxlint-tsgolint": "7.1.2000",
 		"postcss-html": "2.0.0",
 		"publint": "0.3.25",
 		"rimraf": "6.1.3",
