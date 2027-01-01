@@ -40,7 +40,7 @@ export default (thisElement: HTMLDetailsElement): void => {
 		customElements.define(DETAILS_CONTENT_ELEMENT_NAME, DetailsContentElement);
 	}
 
-	const detailsContentElement = document.createElement(DETAILS_CONTENT_ELEMENT_NAME) as DetailsContentElement;
+	const detailsContentElement = new DetailsContentElement();
 	detailsContentElement.duration = duration;
 	detailsContentElement.easing = easing;
 	detailsContentElement.append(fragment);

@@ -18,6 +18,7 @@ test('全選択', () => {
 	const checkbox = new Checkbox({ id: 'checkboxes' });
 
 	const $checkboxes = checkbox.elements;
+
 	expect($checkboxes.filter((element) => element.checked)).toHaveLength(1);
 	expect($checkboxes.filter((element) => !element.checked)).toHaveLength(1);
 
@@ -32,6 +33,7 @@ test('全解除', () => {
 	const checkbox = new Checkbox({ id: 'checkboxes' });
 
 	const $checkboxes = checkbox.elements;
+
 	expect($checkboxes.filter((element) => element.checked)).toHaveLength(1);
 	expect($checkboxes.filter((element) => !element.checked)).toHaveLength(1);
 

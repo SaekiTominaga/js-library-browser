@@ -12,6 +12,7 @@ describe('validate', () => {
 		const validationMessageIsbnCheckdigit = new ValidationMessageIsbnCheckdigit(VALIDATION_MESSAGE_ISBN_CHECKDIGIT);
 
 		$input.setCustomValidity(TEMP_MESSAGE);
+
 		expect($input.validationMessage).toBe(TEMP_MESSAGE);
 
 		const result = validate($input, { validationMessageIsbnCheckdigit });
@@ -27,6 +28,7 @@ describe('validate', () => {
 		const validationMessageIsbnCheckdigit = new ValidationMessageIsbnCheckdigit(VALIDATION_MESSAGE_ISBN_CHECKDIGIT);
 
 		$input.setCustomValidity(TEMP_MESSAGE);
+
 		expect($input.validationMessage).toBe(TEMP_MESSAGE);
 
 		const result = validate($input, { validationMessageIsbnCheckdigit });

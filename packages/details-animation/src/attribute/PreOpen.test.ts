@@ -7,9 +7,11 @@ test('state property', () => {
 	expect(preOpen.state).toBeFalsy();
 
 	preOpen.state = true;
+
 	expect(preOpen.state).toBeTruthy();
 
 	preOpen.state = false;
+
 	expect(preOpen.state).toBeFalsy();
 });
 

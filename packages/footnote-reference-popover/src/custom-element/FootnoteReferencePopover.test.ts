@@ -178,14 +178,17 @@ describe('attributes', () => {
 		expect($popoverContent.innerHTML).toBe('text<em>em</em><strong>strong</strong>');
 
 		$fnRef.ignore = 'em';
+
 		expect($fnRef.ignore).toBe('em');
 		expect($popoverContent.innerHTML).toBe('text<strong>strong</strong>');
 
 		$fnRef.ignore = undefined;
+
 		expect($fnRef.ignore).toBeUndefined();
 		expect($popoverContent.innerHTML).toBe('text<em>em</em><strong>strong</strong>');
 
 		$fnRef.setAttribute('ignore', 'strong');
+
 		expect($popoverContent.innerHTML).toBe('text<em>em</em>');
 	});
 
@@ -197,14 +200,17 @@ describe('attributes', () => {
 		expect($popover?.ariaLabel).toBeNull();
 
 		$fnRef.popoverLabel = 'foo1';
+
 		expect($fnRef.popoverLabel).toBe('foo1');
 		expect($popover?.ariaLabel).toBe('foo1');
 
 		$fnRef.popoverLabel = undefined;
+
 		expect($fnRef.popoverLabel).toBeUndefined();
 		expect($popover?.ariaLabel).toBeNull();
 
 		$fnRef.setAttribute('popover-label', 'foo2');
+
 		expect($fnRef.popoverLabel).toBe('foo2');
 		expect($popover?.ariaLabel).toBe('foo2');
 	});
@@ -215,12 +221,15 @@ describe('attributes', () => {
 		expect($fnRef.popoverDelayMouseenter).toBeUndefined();
 
 		$fnRef.popoverDelayMouseenter = 'foo1';
+
 		expect($fnRef.popoverDelayMouseenter).toBe('foo1');
 
 		$fnRef.popoverDelayMouseenter = undefined;
+
 		expect($fnRef.popoverDelayMouseenter).toBeUndefined();
 
 		$fnRef.setAttribute('popover-delay-mouseenter', 'foo2');
+
 		expect($fnRef.popoverDelayMouseenter).toBe('foo2');
 	});
 
@@ -230,12 +239,15 @@ describe('attributes', () => {
 		expect($fnRef.popoverDelayMouseleave).toBeUndefined();
 
 		$fnRef.popoverDelayMouseleave = 'foo1';
+
 		expect($fnRef.popoverDelayMouseleave).toBe('foo1');
 
 		$fnRef.popoverDelayMouseleave = undefined;
+
 		expect($fnRef.popoverDelayMouseleave).toBeUndefined();
 
 		$fnRef.setAttribute('popover-delay-mouseleave', 'foo2');
+
 		expect($fnRef.popoverDelayMouseleave).toBe('foo2');
 	});
 });

@@ -48,6 +48,7 @@ describe('validate', () => {
 		const validationMessageMax = new ValidationMessageMax(VALIDATION_MESSAGE_MAX, $input);
 
 		$input.setCustomValidity(TEMP_MESSAGE);
+
 		expect($input.validationMessage).toBe(TEMP_MESSAGE);
 
 		const result = validate($input, { min, max, validationMessageNoExist, validationMessageMin, validationMessageMax });
@@ -69,6 +70,7 @@ describe('validate', () => {
 		const validationMessageMax = new ValidationMessageMax(VALIDATION_MESSAGE_MAX, $input);
 
 		$input.setCustomValidity(TEMP_MESSAGE);
+
 		expect($input.validationMessage).toBe(TEMP_MESSAGE);
 
 		const result = validate($input, { min, max, validationMessageNoExist, validationMessageMin, validationMessageMax });

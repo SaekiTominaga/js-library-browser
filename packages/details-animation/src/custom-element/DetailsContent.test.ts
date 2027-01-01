@@ -19,9 +19,11 @@ describe('attributes', () => {
 			expect($detailsContent.duration?.value).toBe(100);
 
 			$detailsContent.setAttribute('duration', '200');
+
 			expect($detailsContent.duration?.value).toBe(200);
 
 			$detailsContent.removeAttribute('duration');
+
 			expect($detailsContent.duration?.value).toBeUndefined();
 		});
 
@@ -29,6 +31,7 @@ describe('attributes', () => {
 			const $detailsContent = document.querySelector<DetailsContentElement>(DETAILS_CONTENT_ELEMENT_NAME)!;
 
 			$detailsContent.setAttribute('duration', '200');
+
 			expect($detailsContent.duration?.value).toBe(200);
 		});
 
@@ -36,6 +39,7 @@ describe('attributes', () => {
 			const $detailsContent = document.querySelector<DetailsContentElement>(DETAILS_CONTENT_ELEMENT_NAME)!;
 
 			$detailsContent.removeAttribute('duration');
+
 			expect($detailsContent.duration?.value).toBeUndefined();
 		});
 	});
@@ -51,6 +55,7 @@ describe('attributes', () => {
 			expect($detailsContent.easing?.value).toBe('ease');
 
 			$detailsContent.setAttribute('easing', 'ease-in');
+
 			expect($detailsContent.easing?.value).toBe('ease-in');
 		});
 
@@ -58,6 +63,7 @@ describe('attributes', () => {
 			const $detailsContent = document.querySelector<DetailsContentElement>(DETAILS_CONTENT_ELEMENT_NAME)!;
 
 			$detailsContent.setAttribute('easing', 'ease-in');
+
 			expect($detailsContent.easing?.value).toBe('ease-in');
 		});
 
@@ -67,6 +73,7 @@ describe('attributes', () => {
 			expect($detailsContent.easing?.value).toBe('ease');
 
 			$detailsContent.removeAttribute('easing');
+
 			expect($detailsContent.easing?.value).toBeUndefined();
 		});
 	});
