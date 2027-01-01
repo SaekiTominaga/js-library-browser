@@ -194,14 +194,17 @@ describe('attributes', () => {
 		expect($tablist?.ariaLabel).toBeNull();
 
 		$tab.tablistLabel = 'foo1';
+
 		expect($tab.tablistLabel).toBe('foo1');
 		expect($tablist?.ariaLabel).toBe('foo1');
 
 		$tab.tablistLabel = undefined;
+
 		expect($tab.tablistLabel).toBeUndefined();
 		expect($tablist?.ariaLabel).toBeNull();
 
 		$tab.setAttribute('tablist-label', 'foo2');
+
 		expect($tab.tablistLabel).toBe('foo2');
 		expect($tablist?.ariaLabel).toBe('foo2');
 	});
@@ -214,22 +217,27 @@ describe('attributes', () => {
 		expect($tabpanel?.tabIndex).toBe(0);
 
 		$tab.tabpanelFocus = false;
+
 		expect($tab.tabpanelFocus).toBeFalsy();
 		expect($tabpanel?.tabIndex).toBe(-1);
 
 		$tab.tabpanelFocus = true;
+
 		expect($tab.tabpanelFocus).toBeTruthy();
 		expect($tabpanel?.tabIndex).toBe(0);
 
 		$tab.tabpanelFocus = undefined;
+
 		expect($tab.tabpanelFocus).toBeFalsy();
 		expect($tabpanel?.tabIndex).toBe(-1);
 
 		$tab.setAttribute('tabpanel-focus', 'true');
+
 		expect($tab.tabpanelFocus).toBeTruthy();
 		expect($tabpanel?.tabIndex).toBe(0);
 
 		$tab.setAttribute('tabpanel-focus', 'false');
+
 		expect($tab.tabpanelFocus).toBeFalsy();
 		expect($tabpanel?.tabIndex).toBe(-1);
 	});
@@ -243,16 +251,19 @@ describe('attributes', () => {
 		expect($tab.storageKey).toBeUndefined();
 
 		$tab.storageKey = 'test-attributes';
+
 		expect($tab.storageKey).toBe('test-attributes');
 		expect($tab1.ariaSelected).toBe('false');
 		expect($tab2.ariaSelected).toBe('true');
 
 		$tab.storageKey = undefined;
+
 		expect($tab.storageKey).toBeUndefined();
 		expect($tab1.ariaSelected).toBe('true');
 		expect($tab2.ariaSelected).toBe('false');
 
 		$tab.setAttribute('storage-key', 'test-attributes');
+
 		expect($tab.storageKey).toBe('test-attributes');
 		expect($tab1.ariaSelected).toBe('false');
 		expect($tab2.ariaSelected).toBe('true');

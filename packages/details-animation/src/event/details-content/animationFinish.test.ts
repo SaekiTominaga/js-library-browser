@@ -16,6 +16,7 @@ test('close → open', () => {
 	animationFinishEvent(event, {
 		detailsElement: $details,
 	});
+
 	expect($details.open).toBeFalsy(); // 変化しない
 });
 
@@ -29,10 +30,12 @@ test('open → close', () => {
 	const $details = document.createElement('details');
 
 	$details.open = true;
+
 	expect($details.open).toBeTruthy();
 
 	animationFinishEvent(event, {
 		detailsElement: $details,
 	});
+
 	expect($details.open).toBeFalsy();
 });

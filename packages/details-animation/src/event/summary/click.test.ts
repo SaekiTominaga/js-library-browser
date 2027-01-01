@@ -27,7 +27,7 @@ test('close → open', () => {
 	const event = new MouseEvent('click');
 
 	const $details = document.createElement('details');
-	const $detailsContent = document.createElement(DETAILS_CONTENT_ELEMENT_NAME) as DetailsContentElement;
+	const $detailsContent = new DetailsContentElement();
 	const preOpen = new PreOpen($details);
 
 	clickEvent(event, {
@@ -43,7 +43,7 @@ test('open → close', () => {
 	const event = new MouseEvent('click');
 
 	const $details = document.createElement('details');
-	const $detailsContent = document.createElement(DETAILS_CONTENT_ELEMENT_NAME) as DetailsContentElement;
+	const $detailsContent = new DetailsContentElement();
 	const preOpen = new PreOpen($details);
 
 	$details.open = true;
