@@ -31,7 +31,7 @@
 		"eslint-plugin-playwright": "2.12.1",
 		"jest": "30.5.2",
 		"jest-environment-jsdom": "30.5.2",
-		"jsdom-testing-mocks": "1.16.0",
+		"jsdom-testing-mocks": "1.17.0",
 		"markuplint": "5.4.0",
 		"oxfmt": "0.75.0",
 		"oxlint": "1.90.0",
