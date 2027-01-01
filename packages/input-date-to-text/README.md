@@ -12,7 +12,7 @@ Converts `<input type=date>` in the HTML source code to `<input type=text>`. In 
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/input-date-to-text/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/input-date-to-text/demo/)
 
 ## Examples
 

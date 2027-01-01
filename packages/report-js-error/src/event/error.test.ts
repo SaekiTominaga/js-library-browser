@@ -69,7 +69,7 @@ test(
 
 		const fetchOptionsTemp: FetchOption = {
 			...options.fetch,
-			endpoint: new URL('https://saekitominaga.github.io/js-library-browser/packages/report-js-error/'),
+			endpoint: new URL('https://saekitominaga.github.io/js-library-browser/report-js-error/'),
 		};
 
 		await expect(
@@ -77,7 +77,7 @@ test(
 				fetch: fetchOptionsTemp,
 				validate: { ...options.validate },
 			}),
-		).rejects.toThrow(new Error('`https://saekitominaga.github.io/js-library-browser/packages/report-js-error/` is 405 Method Not Allowed'));
+		).rejects.toThrow(new Error('`https://saekitominaga.github.io/js-library-browser/report-js-error/` is 405 Method Not Allowed'));
 	},
 	testTimeout,
 );

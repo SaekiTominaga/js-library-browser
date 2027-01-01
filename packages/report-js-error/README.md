@@ -7,7 +7,7 @@ Detects the `error` event of the `window` object and sends error information to 
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/report-js-error/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/report-js-error/demo/)
 
 ## Examples
 

@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/form-submit-overlay/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/form-submit-overlay/demo/)
 
 ## Examples
 

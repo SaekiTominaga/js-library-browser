@@ -20,16 +20,16 @@ describe('validate', () => {
 describe('closestHTMLPage', () => {
 	test('正常系', async () => {
 		const { fetchedResponses, closestHTMLPageData } = await closestHTMLPage(
-			'https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/dir2/file',
+			'https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/dir2/file',
 		);
 
 		expect(fetchedResponses).toHaveLength(2);
-		expect(closestHTMLPageData?.url).toBe('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/');
+		expect(closestHTMLPageData?.url).toBe('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/');
 		expect(closestHTMLPageData?.title).toBe('dummy');
 	});
 
 	test('maxFetchCount', async () => {
-		const { fetchedResponses } = await closestHTMLPage('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/dir2/file', {
+		const { fetchedResponses } = await closestHTMLPage('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/dir2/file', {
 			maxFetchCount: 1,
 		});
 
@@ -39,7 +39,7 @@ describe('closestHTMLPage', () => {
 
 describe('fetchProcess', () => {
 	test('oGP', async () => {
-		const { response, htmlPage, title } = await fetchProcess(new URL('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/'));
+		const { response, htmlPage, title } = await fetchProcess(new URL('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/'));
 
 		expect(response.ok).toBeTruthy();
 		expect(htmlPage).toBeTruthy();
@@ -47,9 +47,7 @@ describe('fetchProcess', () => {
 	});
 
 	test('<title>', async () => {
-		const { response, htmlPage, title } = await fetchProcess(
-			new URL('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/'),
-		);
+		const { response, htmlPage, title } = await fetchProcess(new URL('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/'));
 
 		expect(response.ok).toBeTruthy();
 		expect(htmlPage).toBeTruthy();
@@ -65,12 +63,9 @@ describe('fetchProcess', () => {
 	});
 
 	test('no matched mime type', async () => {
-		const { response, htmlPage, title } = await fetchProcess(
-			new URL('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/'),
-			{
-				mimeTypes: ['application/xhtml+xml'],
-			},
-		);
+		const { response, htmlPage, title } = await fetchProcess(new URL('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/'), {
+			mimeTypes: ['application/xhtml+xml'],
+		});
 
 		expect(response.ok).toBeTruthy();
 		expect(htmlPage).toBeFalsy();
@@ -78,12 +73,9 @@ describe('fetchProcess', () => {
 	});
 
 	test('method: head', async () => {
-		const { response, htmlPage, title } = await fetchProcess(
-			new URL('https://saekitominaga.github.io/js-library-browser/packages/closest-html-page/demo/dir1/'),
-			{
-				fetchOptions: { method: 'head' },
-			},
-		);
+		const { response, htmlPage, title } = await fetchProcess(new URL('https://saekitominaga.github.io/js-library-browser/closest-html-page/demo/dir1/'), {
+			fetchOptions: { method: 'head' },
+		});
 
 		expect(response.ok).toBeTruthy();
 		expect(htmlPage).toBeTruthy();

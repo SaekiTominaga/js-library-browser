@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/input-file-preview/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/input-file-preview/demo/)
 
 ## Examples
 

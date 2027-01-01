@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/form-before-unload-confirm/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/form-before-unload-confirm/demo/)
 
 ## Examples
 

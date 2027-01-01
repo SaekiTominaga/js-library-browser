@@ -14,7 +14,7 @@ Using the `CustomStateSet`. ([Can I use...](https://caniuse.com/mdn-api_customst
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/input-switch/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/input-switch/demo/)
 
 ## Examples
 

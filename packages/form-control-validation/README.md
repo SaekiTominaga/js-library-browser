@@ -14,7 +14,7 @@ Using the `ariaLabelledByElements` property. ([Can I use...](https://caniuse.com
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/form-control-validation/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/form-control-validation/demo/)
 
 ## Examples
 

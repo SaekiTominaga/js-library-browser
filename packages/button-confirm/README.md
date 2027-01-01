@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/button-confirm/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/button-confirm/demo/)
 
 ## Examples
 

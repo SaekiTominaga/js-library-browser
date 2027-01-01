@@ -9,7 +9,7 @@ As a practical use case, this script put this script in error pages like 403, 40
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/report-same-referrer/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/report-same-referrer/demo/)
 
 ## Examples
 

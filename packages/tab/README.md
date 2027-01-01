@@ -25,7 +25,7 @@ Using the `ariaControlsElements` property. ([Can I use...](https://caniuse.com/m
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/tab/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/tab/demo/)
 
 ## Examples
 

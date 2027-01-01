@@ -5,7 +5,7 @@
 
 ## Demo
 
-- [Demo page](https://saekitominaga.github.io/js-library-browser/packages/writing-mode/demo/)
+- [Demo page](https://saekitominaga.github.io/js-library-browser/writing-mode/demo/)
 
 ## Examples
 
